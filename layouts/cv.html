@@ -1,18 +1,18 @@
 {{ define "main" }}
 <h1 class="display">CV (short)</h1>
 <section>
-  <h2 class="label">Education</h2>
-  <ul class="rows cv">
-  {{ range hugo.Data.cv.education }}
-    <li><span class="ui date">{{ .when }}</span><span><strong>{{ .where }}</strong><span class="ui meta inline">{{ .city }}</span><span class="role">{{ .what }}</span></span></li>
-  {{ end }}
-  </ul>
-</section>
-<section>
   <h2 class="label">Experience</h2>
   <ul class="rows cv">
   {{ range hugo.Data.cv.experience }}
     <li><span class="ui date">{{ .when }}</span><span><strong>{{ .where }}</strong><span class="ui meta inline">{{ .city }}</span><span class="role">{{ .role }}</span><span class="what">{{ .what }}</span></span></li>
+  {{ end }}
+  </ul>
+</section>
+<section>
+  <h2 class="label">Education</h2>
+  <ul class="rows cv">
+  {{ range hugo.Data.cv.education }}
+    <li><span class="ui date">{{ .when }}</span><span><strong>{{ .where }}</strong><span class="ui meta inline">{{ .city }}</span><span class="role">{{ .what }}</span></span></li>
   {{ end }}
   </ul>
 </section>

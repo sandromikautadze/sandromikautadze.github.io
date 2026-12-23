@@ -1,12 +1,3 @@
-publications:
-- title: '[Paper title]'
-  year: '2027'
-  meta: '[Venue] · with [coauthors]'
-  links:
-  - label: arXiv
-    url: '#'
-  - label: Code
-    url: '#'
 hackathons:
 - title: My Journalist
   year: '2025'

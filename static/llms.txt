@@ -1,14 +1,14 @@
 # Sandro Mikautadze
 
-> AI researcher interested in multimodality and mechanistic interpretability. MSc in AI and Advanced Visual Computing, École Polytechnique; BSc in Mathematical and Computing Sciences for AI, Bocconi.
+> AI research engineer at Photon Technologies, interested in applying AI (and math) to hard, open problems. MSc in AI and Advanced Visual Computing, École Polytechnique; BSc in Mathematical and Computing Sciences for AI, Bocconi.
 
 ## Pages
 
 - [About](https://sandromikautadze.github.io/): bio
 - [News](https://sandromikautadze.github.io/news/): recent updates
-- [Things](https://sandromikautadze.github.io/things/): publications, hackathons, university projects
+- [Things](https://sandromikautadze.github.io/things/): hackathons, university projects
 - [Blog](https://sandromikautadze.github.io/blog/): technical posts, plus essays on Medium
-- [CV](https://sandromikautadze.github.io/cv/): education and experience
+- [CV](https://sandromikautadze.github.io/cv/): experience and education
 - [RSS feed](https://sandromikautadze.github.io/blog/index.xml)
 - [Sitemap](https://sandromikautadze.github.io/sitemap.xml)
 

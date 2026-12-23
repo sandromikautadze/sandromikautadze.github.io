@@ -5,10 +5,6 @@
 </article>
 {{ $r := hugo.Data.things }}
 <section>
-  <h2 class="label">Publications</h2>
-  {{ partial "work-list.html" $r.publications }}
-</section>
-<section>
   <h2 class="label">Additional work</h2>
   <h3 class="sub">Hackathons</h3>
   {{ partial "work-list.html" $r.hackathons }}

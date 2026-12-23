@@ -2,9 +2,9 @@
 title: Sandro Mikautadze
 aliases: [/contact.html]
 ---
-I'm a research intern at Doctolib, working on vision-language models. I was previously a research intern at Dassault Systèmes. My main interests include **multimodality** and **mechanistic interpretability**.
+I work on AI and finance at Photon Technologies in London. Before that, I was a research intern at Doctolib, working on vision-language models, and at Dassault Systèmes, working on 3D deep learning. My main interests broadly include applying AI (and math) to hard, open problems.
 
-My academic background has always focused on AI, starting in 2021 at Bocconi in Italy, passing through UW-Madison in the US, and finishing in 2026 at École Polytechnique in France.
+I studied AI the whole way through. I started in 2021 with Italy's first-ever BSc in AI at Bocconi, spent a few months in the US at UW–Madison, and then moved to Paris for my MSc at École Polytechnique, finishing in 2026.
 
 Fyi, I play football and enjoy sports, support Inter, edit videos, play the ukulele very badly, miss being an actor, and sometimes *seek discomfort*. 
 
